@@ -1,9 +1,11 @@
 # Pushdown reference
 
 Applies to the **Trino 483 and 484** connector builds with **DuckDB 2.0.0 / native
-JDBC 2.0.0.0, Quack JDBC 0.14.0 and trino_parity 0.5.2**. Use the package labelled
+JDBC 2.0.0.0, Quack JDBC 0.14.1 and trino_parity 0.5.2**. Use the package labelled
 for your Trino engine. [Doris has a separate allowlist](../doris-duckbridge/README-pushdown-reference.md).
 The two builds intentionally have different temporal pushdown gates.
+Quack 0.14.1's upstream DuckDB 2.0.1 verification does not change these engine pins
+or widen pushdown; see the [driver intake](dev-docs/REPORT-quack-0.14.1-intake-2026-11-20.md).
 
 The connector has extensive predicate/function pushdown, but **being admitted by
 the translator is not the same as complete semantic qualification**. The known

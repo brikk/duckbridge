@@ -38,7 +38,11 @@ see below).
 
 The plugin bundles its JDBC drivers. Driver versions are pinned in
 [`gradle/libs.versions.toml`](gradle/libs.versions.toml).
-Quack JDBC **0.14.0** finishes unread results before closing or superseding them.
+Current source builds use Quack JDBC **0.14.1**, a verification-only release
+documenting upstream driver compatibility with DuckDB **2.0.1**. It does not change
+the embedded DuckDB pin or establish a new connector/parity qualification on 2.0.1;
+see the [driver intake](trino-duckbridge/dev-docs/REPORT-quack-0.14.1-intake-2026-11-20.md).
+The driver finishes unread results before closing or superseding them.
 Closing an unfinished result can wait for the remaining execution and transfer;
 closing FETCH failures are reported rather than silently aborting the next operation.
 

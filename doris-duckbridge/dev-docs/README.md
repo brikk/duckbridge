@@ -28,7 +28,10 @@ the BE correctness fixture requires ASAN. The [API30 adoption](REVIEW-doris-api3
 records SDK intake, the complete JNI build and scoped live checks. The [API27 qualification](QUALIFICATION-api27-2026-11-02.md)
 applies only to the previous pin, not to API30.
 
-The current Quack driver is 0.14.0; 0.13.0's Java-17 consumer qualification is recorded
+The current Quack driver is 0.14.1, a verification-only release recording upstream
+DuckDB 2.0.1 coverage; see the [shared driver intake](../../trino-duckbridge/dev-docs/REPORT-quack-0.14.1-intake-2026-11-20.md).
+The API30 live receipt remains evidence for its actual 0.14.0 / DuckDB 2.0.0 inputs.
+0.13.0's Java-17 consumer qualification is recorded
 in the [publication receipt](../../trino-duckbridge/dev-docs/REPORT-release-publication-2026-11-04.md).
 The earlier 0.12.1 module/package and API-27/JNI-6 live checks remain in the
 [prior receipt](../../trino-duckbridge/dev-docs/archive/REPORT-release-closeout-2026-11-03.md#quack-jdbc-0121-intake).

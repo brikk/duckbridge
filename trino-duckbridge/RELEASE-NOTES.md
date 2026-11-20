@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Quack JDBC **0.14.1**: verification-only release recording upstream driver
+  coverage of DuckDB **2.0.1**, with no functional driver change from 0.14.0.
+  Embedded DuckDB, server fixtures and the parity-extension pin remain unchanged.
 - Quack JDBC **0.14.0**: `ResultSet` getters are strict (`SQLException` instead of
   a leaked `NumberFormatException`/`IllegalArgumentException` for unconvertible
   values), and an HTTP POST is no longer replayed at another resolved address after

@@ -2,8 +2,10 @@
 
 This is the read-only Doris connector's current renderer, not the Trino function
 catalog. It requires the matching pinned Doris runtime and DuckDB 2.0.0/Quack
-JDBC 0.14.0. Admission is conditional on the actual expression and column types;
+JDBC 0.14.1. Admission is conditional on the actual expression and column types;
 a function name alone is not a guarantee for every overload/input.
+The driver's upstream DuckDB 2.0.1 verification does not expand this allowlist or
+replace the retained DuckDB 2.0.0 runtime qualification.
 
 ## Predicates and projection
 

@@ -2,8 +2,11 @@
 
 ## Maintained contract
 
-The connectors use Quack JDBC 0.14.0 with DuckDB 2.0.0 and assert actual v3
-negotiation. Ordinary cancellation/SQLState 57014, recovery, bounded partition
+The connectors use Quack JDBC 0.14.1; consumer fixtures remain on DuckDB 2.0.0
+and assert actual v3 negotiation. The verification-only driver release records
+upstream DuckDB 2.0.1 coverage without changing the wire format
+([intake](REPORT-quack-0.14.1-intake-2026-11-20.md)).
+Ordinary cancellation/SQLState 57014, recovery, bounded partition
 CANCEL/DISCONNECT and healthy heartbeat/close cases have consumer regressions.
 They do not prove every blocked I/O operation can be forcibly interrupted.
 

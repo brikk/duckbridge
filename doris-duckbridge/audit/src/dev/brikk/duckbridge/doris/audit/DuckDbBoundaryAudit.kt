@@ -44,10 +44,10 @@ object DuckDbBoundaryAudit {
         val jar = Path.of(connection.javaClass.protectionDomain.codeSource.location.toURI())
         val sha256 = MessageDigest.getInstance("SHA-256").digest(jar.readBytes()).joinToString("") { "%02x".format(it) }
         val expected = if (transport == "quack") System.getProperty("duckbridge.qualification.quack.sha256",
-            "0fa0cc634d35cb2a77ff88232fe1f6a3fd1570ba54729c9cc50005c7b575f1cf")
+            "011fbe4b36ce1fe47694ce609ef9aad63a18d958c36a41ea0d77e52f1d301474")
             else "5170daa90a43296705127ef3c80834ba1cd275ec9d765a9f7eee346ab0087186"
         check(sha256 == expected) { "Unqualified $transport driver bytes: $jar ($sha256)" }
-        if (transport == "quack") check(driver == System.getProperty("duckbridge.qualification.quack.version", "0.14.0")) {
+        if (transport == "quack") check(driver == System.getProperty("duckbridge.qualification.quack.version", "0.14.1")) {
             "Unexpected Quack driver: $driver"
         }
         connection.createStatement().use { statement ->
